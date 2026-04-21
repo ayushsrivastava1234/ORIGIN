@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "next.config.mjs", "next.config.mjs", "app/(auth)/sign-in/[[...sign-in]]/page.js", "next.config.js", "app/layout.js"  ],
   "exclude": ["node_modules"]
 }
